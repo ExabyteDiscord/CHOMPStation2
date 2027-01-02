@@ -1,0 +1,10 @@
+author: "Diana"
+delete-after: True
+changes:
+  - bugfix: "Mechatronics Part Analysis research now works"
+  - bugfix: "Robot brute surgery now works again"
+  - bugfix: "Robotics console no longer spams chat."
+  - bugfix: "Limb repair surgery now properly works."
+  - bugfix: "Ghosts can no longer do amputation surgery"
+  - bugfix: "Ghosts can no longer do sugery in general."
+  - rscadd: "Adds hoists to engi lathe"
